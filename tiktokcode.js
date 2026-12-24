@@ -209,7 +209,7 @@ function cheklivetik() {
 var iii = 0;
 while (true) {sleep(1000);
 iii++;
-if(iii > 20) {break;}
+if(iii > 7) {break;}
 var nkl = timbux("Nhập");   
 if (!nkl) {continue;}
 return "LIVE";
