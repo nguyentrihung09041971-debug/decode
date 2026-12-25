@@ -254,11 +254,10 @@ function VETRANGCHU() {
 
 
 function check3Nut() {
-    sleep(5000);
+    sleep(3000);
 var ii = 0;
 while (true) {
-ii++;sleep(1000);
-if (ii > 4) {return "VIDEOS_LOI";}
+ii++;
 var nkl = timbux("Nút Thích. Hãy nhấn đúp") || timbux("Nhấn đúp và giữ để thay đổi cảm xúc");
 if (nkl) {break;}
 
@@ -267,6 +266,8 @@ if (nkl) {break;}
 
 var nkl = timbux("Nút Chia sẻ. Nhấn đúp");
 if (nkl) {return "VIDEOS_LOI";}
+
+    if (ii > 4) {return "VIDEOS_LOI";}
 luottu();continue;
 }
 }
