@@ -847,7 +847,7 @@ function luotxuong(heSo) {
     yStart = Math.max(100, Math.min(device.height - 120, yStart));
     yEnd = Math.max(100, Math.min(device.height - 120, yEnd));
 
-    swipe(x, yStart, x, yEnd, 900);
+    swipe(x, yStart, x, yEnd, 2400);
 }
 
 
