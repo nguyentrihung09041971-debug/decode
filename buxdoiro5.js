@@ -851,7 +851,7 @@ function luotxuong(heSo) {
 }
 
 
-Function luotmanh(heSo) {
+function luotmanh(heSo) {
     var k = heSo || 1;
     var x = Math.round(device.width * 0.5);
     var yStart = Math.round(device.height * 0.72);
