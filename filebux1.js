@@ -34,7 +34,7 @@ function dup() {
         var n = a.get(i);
         if (n.text() || n.desc()) {
             var b = n.bounds();
-             log(n.text() + " | " + n.desc() + " | " + b.centerX() + "," + b.centerY());
+           //  log(n.text() + " | " + n.desc() + " | " + b.centerX() + "," + b.centerY());
         }
     }
 }
