@@ -583,6 +583,46 @@ var nkl = timbux("Xong");
 if (!nkl) {sleep(500);continue;}  
 bamchung(nkl);sleep(2000);back();break;}}
 
+function bcndvp() {
+    while (true) {
+        hetlag();
+        dup();
+        sleep(500);
+        var nkl = timbux("Báo cáo nội dung vi phạm");
+        if (!nkl) { sleep(1000); continue; }
+        bamchung(nkl);     
+        break;
+    }
+    
+    while (true) {
+        hetlag();
+        dup();
+        sleep(500);
+        var nkl = timbux("Xác nhận");
+        if (!nkl) { sleep(1000); continue; }
+        bamchung(nkl);  
+        bamvaoquayve();          
+        break;
+    }
+    
+}
+
+function baoloitik() {
+    while (true) {
+        sleep(1000);
+        var nkl = timbux("Bỏ Job");
+        if (!nkl) { continue; }
+        bamchung(nkl);
+        break;
+    }
+    while (true) {
+        sleep(1000);
+        var nkl = timbux("Quay về");
+        if (!nkl) { continue; }
+        bamchung(nkl);
+        break;
+    }
+}
 
 
 
