@@ -135,11 +135,11 @@ function timmenu() {
 while (true) {sleep(1000); 
 var nkl = timbux("Menu");
 if (!nkl) {back();continue;}
-bamchung(nkl);
+bamchung(nkl);sleep(500);
 while (true) {
 var nkl = timbux("Mở công cụ chuyển trang cá nhân");   
 if (!nkl) {continue;}  
-bamchung(nkl);
+bamchung(nkl);sleep(500);
 break;}
 break;}}
 
