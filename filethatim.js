@@ -313,6 +313,7 @@ var GBL = bamvaonutgoi();
 if (GBL == "LINK_NAY_LOI") {
 log("GBL");   
 fbvelai();return "TONG_LOI";}
+back();sleep(500);back(500);
 fbvelai();sleep(2000);
 
 }
@@ -349,6 +350,7 @@ if (kiemtra == "NOVIDEO") {fbbvelai(); return "BAO_TONG";}
 //////
 var ghi = bamcx(loaicx);
 if (ghi == "LOI_ROI") {fbbvelai(); return "BAO_TONG";}
+back();sleep(500);back(500);   
 fbbvelai();sleep(2000);
 }  
 
