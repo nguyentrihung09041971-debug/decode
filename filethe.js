@@ -207,7 +207,7 @@ if (XEMBL == "LINK_NAY_LOI") {velaithe();return"LOI_THE";}
 function nvthichthe() {  
 var CHEKTHE =   chekthe(); 
 if (CHEKTHE == "LINK_NAY_LOI") {velaithe();return"LOI_THE";}  
-var THICHTHE = thichthe(); 
+var THICHTHE = bamthich(); 
 if (THICHTHE == "LINK_NAY_LOI") {velaithe();return"LOI_THE";}  
 }
 
