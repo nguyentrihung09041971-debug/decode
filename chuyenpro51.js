@@ -152,17 +152,10 @@ bamchung(nkl);
 while(true) {
 var nkl = timbux("Bỏ qua");
 if (nkl) {
-back();sleep(1);back();sleep(3000);
+back();sleep(1000);back();sleep(3000);
 break;}
 sleep(3000);
 
-var Pao = 0;
-while (true){
-var nkl = timbux("Menu");
-if (nkl) {sleep(500);continue;}
-Pao++;
-if (Pao > 5) {break;}sleep(500);
-continue;}
 
 
 break;}
