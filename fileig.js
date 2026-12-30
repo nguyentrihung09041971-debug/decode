@@ -170,8 +170,9 @@ function igtong(loaiig) {
  if (DBL == "LINK_NAY_LOI") {velaiig();return"LOI_IG";}
  var NG  = bamgoi();
  if (NG  == "LINK_NAY_LOI") {velaiig();return"LOI_IG";}  
- velaiig();
+ 
  } //// 2 
+    velaiig();
 }
 
 
