@@ -161,7 +161,7 @@ while (true){
 var nkl = timbux("Menu");
 if (nkl) {sleep(500);continue;}
 Pao++;
-if (Pao > 20) {break;}sleep(500);
+if (Pao > 5) {break;}sleep(500);
 continue;}
 
 
